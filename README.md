@@ -15,7 +15,7 @@ An educational Python project for exploring Boolean logic gates and seeing how a
 Python 3.10 or newer is recommended.
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/logic-gates-playground.git
+git clone https://github.com/EmadYaY/logic-gates-playground.git
 cd logic-gates-playground
 python -m venv .venv
 ```
